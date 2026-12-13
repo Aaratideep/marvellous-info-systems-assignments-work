@@ -1,0 +1,6 @@
+no1=int(input("Enter first number:"))
+no2=int(input("Enter second number:"))
+print("Addition of two numbers is:",no1+no2)
+print("Subtraction of two numbers is:",no1-no2)
+print("Multiplication of two numbers is:",no1*no2)
+print("Division of two numbers is:",no1/no2)
